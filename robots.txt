@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /seo-report.html
+
+Sitemap: https://www.your-domain.in/sitemap.xml
